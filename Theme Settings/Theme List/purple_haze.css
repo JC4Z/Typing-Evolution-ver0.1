@@ -1,0 +1,8 @@
+:root
+{
+    --bgcolor: rgb(0, 0, 0);
+    --primarycolor: rgb(255, 255, 255);
+    --secondarycolor: rgb(165, 165, 165);
+    --btncolor: rgb(65, 2, 180);
+    --hypercolor: rgb(15, 119, 255);
+}

@@ -1,0 +1,53 @@
+/* --------------------------Main Game-------------------------- */
+.main-game-styles
+{
+    border-radius: 8px;
+    border: 4px solid var(--primarycolor);
+    outline: none;
+    color: var(--secondarycolor);
+    text-align: left;
+    padding: 2px 2px;
+    align-items: top;
+    overflow: hidden;
+    position: relative;
+    background-color: var(--bgcolor);
+}
+
+
+/* --------------------------Story Scenario-------------------------- */
+.story-disp, .story-type
+{
+    width: 47%;
+    line-height: 48px;
+    height: 576px;
+}
+
+
+/* --------------------------Word Scenario -------------------------- */
+.word-disp, .word-type
+{  
+    width: 96%;
+    line-height: 48px;
+    padding-left: 16px;
+}
+.word-disp
+{
+    height: 140px;
+}
+.word-type
+{
+    height: 48px;
+    padding-top: 0;
+}
+
+
+/* --------------------------letter detection settings --------------------------*/
+.cor
+{
+    color: var(--primarycolor);
+}
+.incor
+{
+    background-color: var(--hypercolor);
+    text-decoration: underline var(--btncolor);
+}

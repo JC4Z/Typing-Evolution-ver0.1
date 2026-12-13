@@ -1,0 +1,83 @@
+<div class="keyboard align-center">
+
+    <!-- Row 1 -->
+    <p class="row">
+        <button class="key virtual-key g-font" value="Q">Q</button>
+        <button class="key virtual-key g-font" value="W">W</button>
+        <button class="key virtual-key g-font" value="E">E</button>
+        <button class="key virtual-key g-font" value="R">R</button>
+        <button class="key virtual-key g-font" value="T">T</button>
+        <button class="key virtual-key g-font" value="Y">Y</button>
+        <button class="key virtual-key g-font" value="U">U</button>
+        <button class="key virtual-key g-font" value="I">I</button>
+        <button class="key virtual-key g-font" value="O">O</button>
+        <button class="key virtual-key g-font" value="P">P</button>
+    </p>
+
+    <!-- Row 2 -->
+    <p class="row row2">
+        <button class="key virtual-key g-font" value="A">A</button>
+        <button class="key virtual-key g-font" value="S">S</button>
+        <button class="key virtual-key g-font" value="D">D</button>
+        <button class="key virtual-key g-font" value="F"><u>F</u></button>
+        <button class="key virtual-key g-font" value="G">G</button>
+        <button class="key virtual-key g-font" value="H">H</button>
+        <button class="key virtual-key g-font" value="J"><u>J</u></button>
+        <button class="key virtual-key g-font" value="K">K</button>
+        <button class="key virtual-key g-font" value="L">L</button>
+        <button class="key virtual-key g-font" value=";" hidden>;</button>
+        <button class="key virtual-key g-font" value="'" hidden>'</button>
+    </p>
+
+    <!-- Row 3 -->
+    <p class="row row3">
+        <button class="key virtual-key g-font" value="Z">Z</button>
+        <button class="key virtual-key g-font" value="X">X</button>
+        <button class="key virtual-key g-font" value="C">C</button>
+        <button class="key virtual-key g-font" value="V">V</button>
+        <button class="key virtual-key g-font" value="B">B</button>
+        <button class="key virtual-key g-font" value="N">N</button>
+        <button class="key virtual-key g-font" value="M">M</button>
+        <button class="key virtual-key g-font" value="," hidden>,</button>
+        <button class="key virtual-key g-font" value="." hidden>.</button>
+    </p>
+
+    <!-- row4 (spacebar) -->
+    <p class="row" style="justify-content: center;">
+        <button class="key virtual-key g-font spacebar">typ-E-v0.1</button>
+    </p>
+
+    <audio id="click-sound" src="../Virtual_keyboard Settings/key-press-4.wav" preload="auto"></audio>
+    <!-- Keyboard css -->
+    <style>
+    .keyboard 
+    {
+        display: inline;
+        gap: 0px;
+    }
+    .row 
+    {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+    .row2 
+    {
+        margin-left: 2rem;
+    } 
+    .row3 
+    {
+        margin-left: 4rem;
+    }
+    .key
+    {
+        width: 56px;
+        font-weight: bold;
+    }
+    .spacebar
+    {
+        width: 316px;
+        font-weight: bold;
+    }
+    </style>
+</div>
